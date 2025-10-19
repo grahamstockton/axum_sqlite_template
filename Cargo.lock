@@ -101,6 +101,8 @@ name = "axum_sqlite_template"
 version = "0.1.0"
 dependencies = [
  "axum",
+ "serde",
+ "serde_json",
  "sqlx",
  "tokio",
 ]
